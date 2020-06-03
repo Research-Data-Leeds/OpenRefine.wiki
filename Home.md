@@ -30,3 +30,6 @@ Paris example [(Part 1)](https://upload.wikimedia.org/wikipedia/commons/3/30/Wik
 [https://github.com/OpenRefine/OpenRefine/wiki/Reconciliation](https://github.com/OpenRefine/OpenRefine/wiki/Reconciliation)
 
 Obtaining Wikidata Q numbers. Once you have reconciled a column to Wikidata, you can obtain the Qids in a new column, by using the Add column based on this column operation with the following GREL expression: cell.recon.match.id
+
+To remove a statement see FAQ - have to use QuickStatements manually
+[https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine/Editing/FAQ](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine/Editing/FAQ)
